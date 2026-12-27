@@ -1,0 +1,185 @@
+.subnav { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--border); }
+.subnav__list { display: flex; flex-wrap: wrap; justify-content: center; list-style: none; margin-block: 0; padding: 0.9rem 0; }
+.subnav__list li:not(:last-child)::after { content: "|"; color: var(--navy); margin: 0 0.9rem; }
+.subnav__list a { color: var(--orange-soft); font-weight: 500; transition: color 0.2s; }
+.subnav__list a:hover, .subnav__list a.is-active { color: var(--navy); }
+
+.home-section { padding: 4.5rem 0; scroll-margin-top: 60px; }
+.home-section--soft { background: var(--bg-soft); }
+.home-section--grey { background: #e9ebef; }
+
+/* Centered About Block */
+.about-center {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+.about-center__content {
+  margin-top: 1.5rem;
+}
+.about-center__text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+/* Enroll Band with Left Logo */
+.enroll-band {
+  background: linear-gradient(120deg, var(--navy), var(--navy-light));
+  color: #fff;
+  padding: 3.5rem 0;
+  scroll-margin-top: 60px;
+}
+.enroll-band__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+.enroll-band__content {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+}
+.enroll-band__logo {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35));
+}
+.enroll-band__text h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 2.6vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.enroll-band__text p {
+  margin: 0;
+  opacity: 0.9;
+  max-width: 580px;
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; list-style: none; padding: 0; margin: 0 0 2.5rem; }
+.step__no { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 1rem; border: 2px solid var(--border); border-radius: 50%; color: var(--navy); font-weight: 600; }
+.step:hover .step__no { background: var(--orange); border-color: var(--orange); color: #fff; }
+.step h3 { margin: 0 0 0.4rem; color: var(--navy); font-size: 1.05rem; font-weight: 600; }
+.step p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.license-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.license-card { padding: 1.4rem 1.2rem; border-radius: 6px; }
+.license-card__no { font-size: 0.85rem; font-weight: 500; }
+.license-card h3 { margin: 0.2rem 0 0.8rem; color: var(--text); font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.license-card p { margin: 0; color: var(--muted); font-size: 0.85rem; }
+.license-card--peach  { background: #fbf1ea; } .license-card--peach  .license-card__no { color: #e0864a; }
+.license-card--blue   { background: #e9eefb; } .license-card--blue   .license-card__no { color: #4a6fe0; }
+.license-card--green  { background: #edf3ec; } .license-card--green  .license-card__no { color: #5a8f5a; }
+.license-card--pink   { background: #fcecef; } .license-card--pink   .license-card__no { color: #d9536b; }
+.license-card--yellow { background: #fbf4e3; } .license-card--yellow .license-card__no { color: #d6a12f; }
+
+@media (max-width: 992px) {
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .license-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .enroll-band__inner { flex-direction: column; align-items: flex-start; }
+  .enroll-band__content { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .subnav__list { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+}
+@media (max-width: 576px) {
+  .steps, .license-grid { grid-template-columns: 1fr; }
+  .home-section { padding: 3rem 0; }
+}
+
+/* THREE TRAINING MODULES START */
+#training-program .steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 992px) {
+  #training-program .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  #training-program .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* THREE TRAINING MODULES END */
+
+/* CIRCULAR RPTO LOGO START */
+
+/* Display the already-cropped image without further cropping or zoom. */
+#enroll-now img.enroll-band__logo {
+  clip-path: none !important;
+  border-radius: 0 !important;
+  transform: none !important;
+  object-fit: contain !important;
+}
+
+/* CIRCULAR RPTO LOGO END */
+
+/* RPTO LOGO SIZE START */
+
+#enroll-now img.enroll-band__logo {
+  --rpto-logo-size: 200px;
+
+  width: var(--rpto-logo-size);
+  height: var(--rpto-logo-size);
+  flex: 0 0 var(--rpto-logo-size);
+  max-width: none;
+
+  /* Show the full image without additional cropping or zoom. */
+  object-fit: contain !important;
+  object-position: center;
+  clip-path: none !important;
+  border-radius: 0 !important;
+  transform: none !important;
+}
+
+@media (max-width: 700px) {
+  #enroll-now img.enroll-band__logo {
+    --rpto-logo-size: 150px;
+  }
+}
+
+/* RPTO LOGO SIZE END */
+
+/* KSRCT LICENSE THEME START */
+
+/* Only the Why We Get License section. */
+#why-license {
+  background: var(--bg-soft, #f5f7fb);
+}
+
+#why-license .section-title {
+  color: var(--navy, #021b45);
+}
+
+/* Override the different pastel card backgrounds. */
+#why-license .license-card {
+  background: #ffffff;
+  border: 1px solid var(--border, #e3e6eb);
+  border-top: 4px solid var(--orange, #f47f24);
+  box-shadow: 0 5px 16px rgba(2, 27, 69, 0.06);
+}
+
+#why-license .license-card__no {
+  color: var(--navy, #021b45);
+}
+
+#why-license .license-card h3 {
+  color: var(--navy, #021b45);
+}
+
+#why-license .license-card p {
+  color: var(--muted, #5f6b7a);
+}
+
+/* KSRCT LICENSE THEME END */

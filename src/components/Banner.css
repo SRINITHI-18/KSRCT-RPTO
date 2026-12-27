@@ -1,0 +1,23 @@
+.banner-department {
+  position: relative;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: url("/images/rpto-banner.jpg") center / cover no-repeat, var(--navy);
+  text-align: center;
+}
+
+.banner-department::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(2, 27, 69, 0.92), rgba(11, 44, 99, 0.8), rgba(2, 27, 69, 0.92));
+}
+
+.banner-content { position: relative; z-index: 1; }
+
+.banner-subtitle { margin: 0 0 0.4rem; color: #fff; font-size: clamp(1.1rem, 2.5vw, 1.6rem); font-weight: 400; }
+.banner-title { margin: 0; color: var(--orange-soft); font-size: clamp(1.6rem, 4.5vw, 2.8rem); font-weight: 500; line-height: 1.2; }
+.banner-tagline { margin: 0.5rem 0 0; color: #fff; font-size: clamp(0.95rem, 2vw, 1.15rem); font-weight: 300; letter-spacing: 0.5px; }

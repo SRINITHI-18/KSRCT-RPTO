@@ -1,0 +1,87 @@
+.rpto-page-section-nav {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border, #e3e6eb);
+  background: #fff;
+}
+
+.rpto-page-section-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rpto-page-section-nav li {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.rpto-page-section-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.3rem 0.25rem;
+  color: #a8490b;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.rpto-page-section-nav a:hover,
+.rpto-page-section-nav a.is-current {
+  color: var(--navy, #021b45);
+}
+
+.rpto-page-section-nav a.is-current {
+  text-decoration: underline;
+  text-decoration-color: var(--orange, #f47f24);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.rpto-page-section-nav a:focus-visible {
+  outline: 2px solid var(--navy, #021b45);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.rpto-page-section-nav__separator {
+  margin-inline: 1rem;
+  color: var(--navy, #021b45);
+}
+
+/* Leave room when scrolling to page sections. */
+.rpto-training .tp-introduction,
+.rpto-training .tp-training-cta,
+.rpto-course-pricing {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 640px) {
+  .rpto-page-section-nav {
+    padding: 0.6rem 0;
+  }
+
+  .rpto-page-section-nav ul {
+    gap: 0.25rem 1rem;
+  }
+
+  .rpto-page-section-nav a {
+    font-size: 0.85rem;
+  }
+
+  .rpto-page-section-nav__separator {
+    display: none;
+  }
+}

@@ -1,0 +1,271 @@
+/* Infrastructure page only. */
+
+.rpto-infrastructure {
+  background: #fff;
+  color: var(--text);
+}
+
+/* ---------- Introduction ---------- */
+
+.rpto-infrastructure .infra-introduction {
+  padding-top: 3rem;
+  padding-bottom: 1.75rem;
+}
+
+.rpto-infrastructure .infra-introduction .section-title {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.rpto-infrastructure .infra-summary {
+  max-width: 1040px;
+  margin-inline: auto;
+}
+
+.rpto-infrastructure .infra-summary p {
+  margin: 0 0 1rem;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.85;
+  text-align: left;
+}
+
+.rpto-infrastructure .infra-summary p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Section links ---------- */
+
+.rpto-infrastructure .infra-section-nav {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+
+.rpto-infrastructure .infra-section-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rpto-infrastructure .infra-section-nav li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.rpto-infrastructure .infra-section-nav a {
+  color: #a8490b;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.rpto-infrastructure .infra-section-nav a:hover {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.rpto-infrastructure .infra-section-nav a:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 5px;
+}
+
+.rpto-infrastructure .infra-nav-separator {
+  color: var(--navy);
+}
+
+/* ---------- Individual facility sections ---------- */
+
+.rpto-infrastructure .infra-facility-section {
+  padding: 2.75rem 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 120px;
+}
+
+.rpto-infrastructure .infra-facility-section:last-child {
+  border-bottom: 0;
+}
+
+.rpto-infrastructure .infra-facility-heading {
+  margin: 0 0 1.75rem;
+  color: var(--orange);
+  font-size: clamp(1.45rem, 2.8vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* ---------- Photograph area ---------- */
+
+.rpto-infrastructure .infra-photo {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #f1f4f8;
+  box-shadow: 0 5px 18px rgba(2, 27, 69, 0.05);
+}
+
+.rpto-infrastructure .infra-photo-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rpto-infrastructure .infra-photo-link:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: -4px;
+}
+
+.rpto-infrastructure .infra-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rpto-infrastructure .infra-photo figcaption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  max-width: calc(100% - 2rem);
+  padding: 0.55rem 0.85rem;
+  border-left: 3px solid var(--orange);
+  border-radius: 2px;
+  background: rgba(2, 27, 69, 0.9);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  pointer-events: none;
+}
+
+/* ---------- Missing-photo placeholder ---------- */
+
+.rpto-infrastructure .infra-photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  height: 100%;
+  padding: 1.25rem 1rem 4rem;
+  background: linear-gradient(135deg, #f5f7fb, #e9eef6);
+  text-align: center;
+}
+
+.rpto-infrastructure .infra-photo-placeholder__title {
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.rpto-infrastructure .infra-photo-placeholder__description {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.rpto-infrastructure .infra-photo-placeholder code {
+  max-width: 100%;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Description below photograph ---------- */
+
+.rpto-infrastructure .infra-facility-description {
+  max-width: 1040px;
+  margin: 1.5rem auto 0;
+}
+
+.rpto-infrastructure .infra-facility-description p {
+  margin: 0;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.85;
+  text-align: left;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .rpto-infrastructure .infra-introduction {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .rpto-infrastructure .infra-section-nav ul {
+    gap: 0.65rem 1rem;
+  }
+
+  .rpto-infrastructure .infra-section-nav a {
+    font-size: 0.88rem;
+  }
+
+  .rpto-infrastructure .infra-nav-separator {
+    display: none;
+  }
+
+  .rpto-infrastructure .infra-facility-section {
+    padding: 2rem 0;
+  }
+
+  .rpto-infrastructure .infra-facility-heading {
+    margin-bottom: 1.25rem;
+  }
+
+  .rpto-infrastructure .infra-photo figcaption {
+    bottom: 0.6rem;
+    left: 0.6rem;
+    max-width: calc(100% - 1.2rem);
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .rpto-infrastructure .infra-photo-placeholder {
+    gap: 0.35rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .rpto-infrastructure .infra-photo-placeholder__title {
+    font-size: 0.95rem;
+  }
+
+  .rpto-infrastructure .infra-photo-placeholder__description,
+  .rpto-infrastructure .infra-photo-placeholder code {
+    font-size: 0.75rem;
+  }
+
+  .rpto-infrastructure .infra-facility-description {
+    margin-top: 1rem;
+  }
+}
+
+/* INFRA IMAGE SIZE START */
+
+.rpto-infrastructure .infra-photo {
+  width: 100%;
+  max-width: 650px;
+  aspect-ratio: 16 / 9;
+  margin-inline: auto;
+}
+
+/* INFRA IMAGE SIZE END */

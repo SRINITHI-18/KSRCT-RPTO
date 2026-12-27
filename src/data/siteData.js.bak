@@ -1,0 +1,186 @@
+/* =========================================================
+   SITE DATA – all text, links and contact details live here.
+   Every component reads from this file, so edit content HERE.
+   Items marked TODO need official RPTO content.
+   ========================================================= */
+
+export const KSRCT_URL = "https://ksrct.ac.in";
+export const HELP_DESK_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScBz7LyVWdOiDI_XV1nP0In6QU9liJPWJupum83X3DjdYHTbA/viewform?usp=header";
+
+/* ---------- NAVIGATION ---------- */
+export const ksrctNav = [
+  "Home", "About", "Academics", "Accreditation", "Life@KSRCT", "Admission",
+  "EmpowerU", "Innovation & Startups", "Research", "Collaboration", "Outreach", "Alumni",
+];
+
+export const rptoTabs = [
+  { label: "Home", path: "/" },
+  { label: "Training Program", path: "/training-program" },
+  { label: "Enroll", path: "/enroll" },
+  { label: "About", path: "/about" },
+  { label: "Organisation Chart", path: "/organisation-chart" },
+  { label: "Student Login", path: "/student-login" },
+  { label: "NEWS", path: "/news" },
+];
+
+export const homeSections = [
+  { id: "about-us", label: "About us" },
+  { id: "why-choose-us", label: "Why Choose us" },
+  { id: "enroll-now", label: "Enroll now" },
+  { id: "training-program", label: "About Training Program" },
+  { id: "why-license", label: "Why we get license" },
+  { id: "help-desk", label: "Help Desk" },
+];
+
+/* ---------- HOME ---------- */
+export const aboutUs = {
+  title: "About 5 TN Air Sqn Tech NCC RPTO",
+  text: [
+    "TODO: Introduction to the Remote Pilot Training Organisation established by 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.",
+    "TODO: Mission, DGCA authorisation details and the role of the RPTO in training NCC cadets and students as certified remote pilots.",
+  ],
+};
+
+export const whyChooseUs = [
+  { title: "India's First NCC RPTO", text: "TODO: Short description of this distinction." },
+  { title: "DGCA Guidelines", text: "TODO: Training delivered as per DGCA norms under the UAS Rules, 2021." },
+  { title: "Qualified Instructors", text: "TODO: Details about certified instructors." },
+  { title: "Flight Simulators", text: "TODO: Details about simulator facilities." },
+  { title: "Hands-on Flying", text: "TODO: Details about the practical flying area and drones." },
+  { title: "Remote Pilot Certificate", text: "TODO: Certification awarded on successful completion." },
+];
+
+export const trainingSteps = [
+  {
+    title: "Theory Classes",
+    text: "DGCA rules and regulations, principles of flight, fixed-wing / rotary-wing operation and basic UAS introduction.",
+    topics: ["UAS Rules, 2021 & DGCA regulations", "Airspace awareness & Digital Sky", "Principles of flight", "Fixed-wing & rotary-wing operations", "Basic meteorology", "Emergency procedures"],
+  },
+  {
+    title: "Ground Training",
+    text: "Hands-on UAS handling, assembly, maintenance and Ground Control Station (GCS) training.",
+    topics: ["Drone assembly & disassembly", "Maintenance & battery handling", "Ground Control Station (GCS)", "Flight planning", "Pre-flight inspection", "Flight logging"],
+  },
+  {
+    title: "Simulator Training",
+    text: "UAS flight training on simulators across multiple modes and simulated weather conditions.",
+    topics: ["Basic flight controls", "Multiple flight modes", "Simulated wind & weather", "Normal & emergency procedures"],
+  },
+  {
+    title: "UAS Flight Training",
+    text: "Pre-flight checks, instructor-accompanied flying, flight manoeuvres, take-off and landing.",
+    topics: ["Pre-flight checks", "Instructor-accompanied flying (dual transmitter)", "Take-off, hover & landing", "Flight manoeuvres", "Emergency handling", "Final skill test"],
+  },
+];
+
+/* 4 cards ("UAV Job Requirement / 70,000+ by 2022" removed) */
+export const licenseReasons = [
+  { no: "01", title: "UAS Rules", text: 'Remote Pilot Certificate is Mandatory with Immediate effect for flying all drones except nano under new "UAS Rules 2021".', theme: "peach" },
+  { no: "02", title: "Penalty", text: "A Penalty of Rs.25,000 Shall be levied on a person flying without a remote pilot license under sub-rule (6) of rule 29 of UAS Rules.", theme: "blue" },
+  { no: "03", title: "Apply Eligibility", text: "18 years of age and above & shall have passed 10th class or its equivalent examination.", theme: "pink" },
+  { no: "04", title: "License Validity", text: "DGCA — approved RPL Validity (Maximum of 10 years under UAS Rule 2021).", theme: "yellow" },
+];
+
+/* ---------- TRAINING PROGRAM PAGE ---------- */
+export const programOverview = [
+  { label: "Duration", value: "TODO: e.g. 5 / 10 days" },
+  { label: "Eligibility", value: "18+ years, 10th pass" },
+  { label: "Certification", value: "DGCA Remote Pilot Certificate" },
+  { label: "Validity", value: "Up to 10 years" },
+];
+
+export const courseCategories = [
+  { title: "Small Category", weight: "Above 2 kg up to 25 kg", text: "TODO: Short description of the small category course." },
+  { title: "Medium Category", weight: "Above 25 kg up to 150 kg", text: "TODO: Short description of the medium category course." },
+  { title: "Small & Medium Category", weight: "Combined course", text: "TODO: Short description of the combined course." },
+];
+
+/* ---------- ENROLL PAGE ---------- */
+export const courseOptions = courseCategories.map((c) => c.title);
+
+export const qualificationOptions = [
+  "10th / SSLC", "12th / HSC", "Diploma", "Undergraduate (UG)", "Postgraduate (PG)", "Other",
+];
+
+export const enrollSteps = [
+  { title: "Check Eligibility", text: "18 years or above and passed 10th class or equivalent." },
+  { title: "Submit the Form", text: "Fill in the enrollment form below with your details." },
+  { title: "Verification", text: "Our team will contact you to verify documents and confirm your batch." },
+  { title: "Start Training", text: "Attend theory, simulator and flying sessions to earn your certificate." },
+];
+
+export const requiredDocuments = [
+  "Aadhaar card (ID proof)",
+  "10th mark sheet (age & education proof)",
+  "Passport-size photographs",
+  "NCC certificate (if applicable)",
+];
+
+/* ---------- ABOUT PAGE ---------- */
+export const aboutPage = {
+  intro: {
+    title: "Who We Are",
+    text: [
+      "TODO: Detailed introduction to the 5 TN Air Sqn Tech NCC Remote Pilot Training Organisation at KSRCT.",
+      "TODO: History, DGCA approval details, infrastructure and achievements.",
+    ],
+  },
+  vision: "TODO: Vision statement of the RPTO.",
+  mission: [
+    "TODO: Mission point 1",
+    "TODO: Mission point 2",
+    "TODO: Mission point 3",
+  ],
+  parents: [
+    {
+      title: "K.S.Rangasamy College of Technology",
+      text: "TODO: Short note about KSRCT (Autonomous, Tiruchengode) and its support for the RPTO.",
+      link: { label: "Visit KSRCT", href: KSRCT_URL },
+    },
+    {
+      title: "5 TN Air Sqn Tech NCC",
+      text: "TODO: Short note about the NCC unit and its role in drone training for cadets.",
+    },
+  ],
+};
+
+/* ---------- STUDENT LOGIN PAGE ---------- */
+export const portalFeatures = [
+  "View your training schedule",
+  "Track your training progress",
+  "Access study materials",
+  "Download certificates & announcements",
+];
+
+/* =========================================================
+   EDIT CONTACT DETAILS HERE (used in the footer)
+   ========================================================= */
+export const footerContact = {
+  emails: ["office@ksrct.ac.in", "info@ksrct.ac.in"],
+  phone: "(04288) 274741 to 274744",
+  phoneHref: "+914288274741",
+  fax: "04288 – 274745",
+  address: "K.S.Rangasamy College of Technology, KSR Kalvi Nagar, Tiruchengode – 637 215, Tamil Nadu, India.",
+};
+
+export const footerColumns = [
+  {
+    title: "Quick Links",
+    links: rptoTabs.map((t) => ({ label: t.label === "NEWS" ? "News" : t.label, to: t.path })),
+  },
+  {
+    title: "Courses",
+    links: courseCategories.map((c) => ({ label: c.title, to: "/training-program" })),
+  },
+  {
+    title: "Resources",
+    links: [
+      { label: "Civil Aviation Requirements", href: "#" },
+      { label: "DGCA RPAS Guidance Manual", href: "#" },
+      { label: "UAS Rules, 2021", href: "#" },
+      { label: "Do's & Don'ts", href: "#" },
+      { label: "Help Desk", href: HELP_DESK_URL },
+    ],
+  },
+];

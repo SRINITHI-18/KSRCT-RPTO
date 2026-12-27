@@ -1,0 +1,263 @@
+.chart-board {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #dce2ee;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 8px 30px rgba(2, 27, 69, 0.08);
+  position: relative;
+}
+
+.chart-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.chart-header__brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+.chart-header__brand img {
+  height: 48px;
+}
+.chart-header__brand h3 {
+  margin: 0;
+  color: #021b45;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.chart-header__sub {
+  margin: 0;
+  color: var(--orange);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.chart-header__banner {
+  background: linear-gradient(135deg, #102a5c, #1a3e82);
+  color: #fff;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  max-width: 680px;
+  margin: 0 auto;
+  box-shadow: 0 4px 14px rgba(2, 27, 69, 0.15);
+}
+.chart-header__banner h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.chart-header__banner h3 {
+  margin: 0.35rem 0 0.2rem;
+  color: #f7a048;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.chart-header__banner p {
+  margin: 0;
+  font-size: 0.88rem;
+  opacity: 0.9;
+}
+
+.chart-tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+.chart-node {
+  width: 100%;
+  max-width: 500px;
+}
+.chart-arrow {
+  color: #021b45;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  user-select: none;
+}
+
+.org-avatar {
+  width: 60px;
+  height: 68px;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #112c58;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+.org-avatar__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.org-avatar__fallback {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.org-member-card {
+  background: #112c58;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0.9rem 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 4px 12px rgba(2, 27, 69, 0.12);
+  border: 1px solid #23477e;
+}
+.org-member-card__content {
+  text-align: left;
+}
+.org-member-card__role {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #f7a048;
+  letter-spacing: 0.8px;
+  margin-bottom: 0.25rem;
+}
+.org-member-card__name {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.rpis-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.rpis-group__badge {
+  background: #102a5c;
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 0.6rem 2.8rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(2, 27, 69, 0.15);
+  z-index: 2;
+}
+.rpis-group__badge h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.rpis-group__badge p {
+  margin: 0;
+  color: #f7a048;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.rpis-connectors-tree {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tree-stem-top {
+  width: 2.5px;
+  height: 18px;
+  background: #021b45;
+}
+
+.tree-branch-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  width: 100%;
+  position: relative;
+}
+
+.tree-branch-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc((100% - 2.5rem) / 6);
+  right: calc((100% - 2.5rem) / 6);
+  height: 2.5px;
+  background: #021b45;
+}
+
+.tree-drop-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.tree-drop-line {
+  width: 2.5px;
+  height: 16px;
+  background: #021b45;
+}
+
+.tree-arrow {
+  color: #021b45;
+  font-size: 1.3rem;
+  line-height: 0.6;
+  margin-top: -2px;
+  font-weight: 900;
+  user-select: none;
+}
+
+.rpis-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  width: 100%;
+  margin-top: 0.2rem;
+}
+.rpi-card {
+  background: #112c58;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(2, 27, 69, 0.12);
+  border: 1px solid #23477e;
+}
+.rpi-card .org-avatar {
+  width: 64px;
+  height: 72px;
+  margin-bottom: 0.75rem;
+}
+.rpi-card__role {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #f7a048;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+.rpi-card__name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  .chart-board { padding: 1.5rem 1rem; }
+  .rpis-grid { grid-template-columns: 1fr; }
+  .rpis-connectors-tree { display: none; }
+}

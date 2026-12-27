@@ -1,0 +1,501 @@
+/*
+ * Training Program page styles only.
+ * Uses existing theme variables, font, containers and button classes.
+ */
+
+.rpto-training {
+  background: #fff;
+  color: var(--text);
+}
+
+/* ---------- Introduction ---------- */
+
+.rpto-training .tp-introduction .section-title {
+  margin-bottom: 1rem;
+}
+
+.rpto-training .tp-introduction-copy {
+  max-width: 850px;
+  margin-bottom: 2.25rem;
+  line-height: 1.8;
+}
+
+/* ---------- Equal course summary cards ---------- */
+
+.rpto-training .tp-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.rpto-training .tp-summary-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.75rem;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--orange);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(2, 27, 69, 0.05);
+}
+
+.rpto-training .tp-summary-card h3 {
+  margin: 0;
+  min-height: 3rem;
+  color: var(--navy);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rpto-training .tp-summary-facts {
+  margin: 1rem 0 1.75rem;
+}
+
+.rpto-training .tp-summary-facts > div {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.rpto-training .tp-summary-facts dt {
+  margin-bottom: 0.25rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.rpto-training .tp-summary-facts dd {
+  margin: 0;
+  color: var(--navy);
+  font-size: 1rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.rpto-training .tp-summary-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  text-align: left;
+}
+
+.rpto-training .tp-summary-action span {
+  font-size: 1.2rem;
+}
+
+.rpto-training .btn:hover {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--navy);
+}
+
+.rpto-training .btn:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+
+/* ---------- Course selection ---------- */
+
+.rpto-training .tp-curriculum {
+  border-top: 1px solid var(--border);
+  background: var(--bg-soft);
+  scroll-margin-top: 100px;
+}
+
+.rpto-training .tp-curriculum .section-title {
+  margin-bottom: 0.9rem;
+}
+
+.rpto-training .tp-curriculum-instructions {
+  margin-bottom: 1.75rem;
+}
+
+.rpto-training .tp-course-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0 0 1.75rem;
+}
+
+.rpto-training .tp-course-tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-width: 0;
+  min-height: 78px;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: left;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.rpto-training .tp-course-tab small {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.rpto-training .tp-course-tab:hover {
+  border-color: var(--navy);
+}
+
+.rpto-training .tp-course-tab.is-selected {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: #fff;
+  box-shadow: inset 0 -3px 0 var(--orange);
+}
+
+.rpto-training .tp-course-tab.is-selected small {
+  color: #e0e8f4;
+}
+
+.rpto-training .tp-course-tab:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+
+/* ---------- Selected course panel ---------- */
+
+.rpto-training .tp-curriculum-panel {
+  min-width: 0;
+  padding: 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 22px rgba(2, 27, 69, 0.04);
+}
+
+.rpto-training .tp-curriculum-panel[hidden] {
+  display: none;
+}
+
+.rpto-training .tp-curriculum-panel:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+
+.rpto-training .tp-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.rpto-training .tp-panel-heading > div {
+  min-width: 0;
+}
+
+.rpto-training .tp-panel-heading h3 {
+  margin: 0 0 0.6rem;
+  color: var(--navy);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rpto-training .tp-panel-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.rpto-training .tp-panel-heading p strong {
+  font-weight: 500;
+}
+
+.rpto-training .tp-duration-badge {
+  flex-shrink: 0;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ---------- Day accordion ---------- */
+
+.rpto-training .tp-day-list {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rpto-training .tp-day {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.rpto-training .tp-day.is-open {
+  border-color: var(--orange);
+}
+
+.rpto-training .tp-day-heading {
+  margin: 0;
+}
+
+.rpto-training .tp-day-trigger {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) 2rem;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 78px;
+  padding: 1rem;
+  border: 0;
+  background: #fff;
+  color: var(--navy);
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+.rpto-training .tp-day-trigger:hover {
+  background: var(--bg-soft);
+}
+
+.rpto-training .tp-day-trigger:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: -3px;
+}
+
+.rpto-training .tp-day-number {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: start;
+  width: 3.5rem;
+  min-height: 3.5rem;
+  border-radius: 8px;
+  background: var(--bg-soft);
+  color: var(--navy);
+}
+
+.rpto-training .tp-day-number > span {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.rpto-training .tp-day-number strong {
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.rpto-training .tp-day.is-open .tp-day-number {
+  background: var(--navy);
+  color: #fff;
+}
+
+.rpto-training .tp-day-title {
+  min-width: 0;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.rpto-training .tp-day-indicator {
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--navy);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.rpto-training .tp-day.is-open .tp-day-indicator {
+  border-color: var(--orange);
+  background: var(--orange);
+}
+
+/* Animate natural content height without a fixed max-height. */
+.rpto-training .tp-day-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    grid-template-rows 250ms ease,
+    opacity 180ms ease,
+    visibility 0s linear 250ms;
+}
+
+.rpto-training .tp-day.is-open .tp-day-panel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  opacity: 1;
+  transition:
+    grid-template-rows 250ms ease,
+    opacity 180ms ease,
+    visibility 0s;
+}
+
+.rpto-training .tp-day-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.rpto-training .tp-day-topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
+  margin: 0;
+  padding: 0.25rem 1.75rem 1.5rem 6rem;
+  list-style: disc;
+}
+
+.rpto-training .tp-day-topics li {
+  min-width: 0;
+  padding-left: 0.15rem;
+  color: var(--text);
+  font-size: 0.92rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.rpto-training .tp-day-topics li::marker {
+  color: var(--orange);
+}
+
+/* ---------- Existing-style call to action ---------- */
+
+.rpto-training .tp-training-cta .cta-band__inner > div:first-child {
+  min-width: 0;
+}
+
+.rpto-training .tp-training-cta .cta-band__actions {
+  flex-shrink: 0;
+}
+
+.rpto-training .tp-training-cta .btn {
+  text-align: center;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 1000px) {
+  .rpto-training .tp-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rpto-training .tp-training-cta .cta-band__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 850px) {
+  .rpto-training .tp-day-topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .rpto-training .tp-summary-grid,
+  .rpto-training .tp-course-tabs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rpto-training .tp-summary-card {
+    padding: 1.4rem;
+  }
+
+  .rpto-training .tp-summary-card h3 {
+    min-height: 0;
+  }
+
+  .rpto-training .tp-course-tab {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 58px;
+    gap: 1rem;
+  }
+
+  .rpto-training .tp-course-tab small {
+    flex-shrink: 0;
+  }
+
+  .rpto-training .tp-curriculum-panel {
+    padding: 1rem;
+  }
+
+  .rpto-training .tp-panel-heading {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .rpto-training .tp-day-trigger {
+    grid-template-columns: 2.75rem minmax(0, 1fr) 1.6rem;
+    gap: 0.65rem;
+    padding: 0.8rem;
+  }
+
+  .rpto-training .tp-day-number {
+    width: 2.75rem;
+    min-height: 3rem;
+  }
+
+  .rpto-training .tp-day-title {
+    font-size: 0.92rem;
+  }
+
+  .rpto-training .tp-day-indicator {
+    width: 1.6rem;
+    height: 1.6rem;
+    font-size: 1.15rem;
+  }
+
+  .rpto-training .tp-day-topics {
+    padding: 0.25rem 1.1rem 1.25rem 2rem;
+  }
+}
+
+/* Honour reduced-motion preferences without changing global styles. */
+@media (prefers-reduced-motion: reduce) {
+  .rpto-training .tp-day-panel,
+  .rpto-training .tp-day.is-open .tp-day-panel,
+  .rpto-training .tp-day-trigger,
+  .rpto-training .tp-course-tab,
+  .rpto-training .btn {
+    transition: none;
+  }
+}

@@ -1,0 +1,40 @@
+.topbar { background: var(--navy); color: #fff; font-size: 0.9rem; }
+.topbar__inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.6rem 0; }
+.topbar__code { font-weight: 500; }
+.topbar__code strong { color: var(--orange); }
+.topbar__link { opacity: 0.85; transition: color 0.2s; }
+.topbar__link:hover { color: var(--orange); opacity: 1; }
+
+.mainnav { background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); position: relative; z-index: 30; }
+.mainnav__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.6rem 0; }
+
+.brand { display: flex; align-items: center; gap: 0.6rem; flex-shrink: 0; }
+.brand img { height: 54px; width: auto; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.2; border-left: 2px solid var(--navy); padding-left: 0.6rem; }
+.brand__name { color: var(--navy); font-weight: 700; font-size: 1.15rem; }
+.brand__sub { color: var(--navy); font-weight: 600; font-size: 0.72rem; }
+.brand__place { color: var(--orange); font-weight: 600; font-size: 0.62rem; }
+
+.mainnav__menu { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem 1.1rem; list-style: none; margin: 0; padding: 0; }
+.mainnav__menu a { color: #555; font-size: 0.92rem; transition: color 0.2s; }
+.mainnav__menu a:hover, .mainnav__menu a.is-current { color: var(--orange); }
+
+.mainnav__toggle { display: none; background: none; border: 1px solid var(--border); border-radius: 4px; font-size: 1.3rem; padding: 0.2rem 0.7rem; cursor: pointer; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 1100px) {
+  .mainnav__toggle { display: block; }
+  .mainnav__menu {
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0;
+    background: #fff; box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  }
+  .mainnav__menu.is-open { display: flex; }
+  .mainnav__menu a { display: block; padding: 0.75rem 1.5rem; border-top: 1px solid var(--border); }
+}
+
+@media (max-width: 576px) {
+  .topbar__inner { flex-direction: column; gap: 0.2rem; }
+}

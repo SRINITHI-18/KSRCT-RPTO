@@ -1,0 +1,250 @@
+.about-dept-page {
+  background: #ffffff;
+  padding-bottom: 3rem;
+}
+
+/* Sub-Navigation Bar matching ksrct.ac.in */
+.dept-subnav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.dept-subnav__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  margin-block: 0;
+  padding: 0.85rem 0;
+}
+
+.dept-subnav__list li:not(:last-child)::after {
+  content: "|";
+  color: var(--navy);
+  margin: 0 0.85rem;
+  font-weight: 400;
+}
+
+.dept-subnav__list a {
+  color: var(--orange-soft);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.dept-subnav__list a:hover,
+.dept-subnav__list a.is-active {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+/* Content Area */
+.dept-content {
+  padding-top: 2rem;
+  max-width: 1100px;
+}
+
+.dept-section {
+  padding: 2.2rem 0;
+  border-bottom: 1px solid #f0f2f5;
+  scroll-margin-top: 70px;
+}
+
+.dept-section:last-of-type {
+  border-bottom: none;
+}
+
+/* Headings in KSRCT Soft Orange */
+.dept-heading {
+  color: var(--orange-soft);
+  font-size: 1.55rem;
+  font-weight: 500;
+  margin: 0 0 1.25rem;
+  line-height: 1.3;
+}
+
+.dept-subheading {
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0 0 0.6rem;
+}
+
+/* Paragraphs & Text */
+.dept-para {
+  color: #333333;
+  font-size: 0.96rem;
+  line-height: 1.75;
+  margin: 0 0 1rem;
+  text-align: justify;
+}
+
+.dept-para a {
+  color: var(--navy);
+  text-decoration: underline;
+}
+.dept-para a:hover {
+  color: var(--orange);
+}
+
+/* Bullet Points */
+.dept-bullets {
+  margin: 0;
+  padding-left: 1.4rem;
+  color: #333333;
+  font-size: 0.96rem;
+  line-height: 1.8;
+}
+
+.dept-bullets li {
+  margin-bottom: 0.5rem;
+}
+
+.dept-bullets strong {
+  color: var(--navy);
+}
+
+/* Link Button */
+.dept-link-btn {
+  display: inline-block;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+.dept-link-btn:hover {
+  color: var(--orange);
+}
+
+/* Parent Organisations Grid */
+.dept-parents-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.dept-parent-box {
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.dept-parent-box h3 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.dept-parent-box p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .dept-subnav__list {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-inline: 1rem;
+  }
+  .dept-parents-grid {
+    grid-template-columns: 1fr;
+  }
+  .dept-para {
+    text-align: left;
+  }
+}
+
+/* PUBLIC DISCLOSURE START */
+
+.rpto-public-disclosure {
+  padding: 2rem 1.5rem;
+  border-bottom: 1px solid var(--border, #e3e6eb);
+  scroll-margin-top: 110px;
+}
+
+.rpto-public-disclosure h2 {
+  margin: 0 0 0.75rem;
+  color: var(--orange, #f47f24);
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+
+.rpto-public-disclosure__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.rpto-public-disclosure__actions .btn {
+  padding: 0.7rem 1.4rem;
+  border: 2px solid var(--navy, #021b45);
+  border-radius: 5px;
+  background: var(--navy, #021b45);
+  color: #fff;
+  text-decoration: none;
+}
+
+.rpto-public-disclosure__actions .rpto-public-disclosure__download {
+  background: #fff;
+  color: var(--navy, #021b45);
+}
+
+.rpto-public-disclosure__actions .btn:hover {
+  border-color: var(--orange, #f47f24);
+  background: var(--orange, #f47f24);
+  color: var(--navy, #021b45);
+}
+
+.rpto-public-disclosure__actions .btn:focus-visible {
+  outline: 3px solid var(--orange, #f47f24);
+  outline-offset: 4px;
+}
+
+.rpto-public-disclosure__viewer {
+  display: block;
+  width: 100%;
+  height: clamp(450px, 80vh, 900px);
+  border: 1px solid var(--border, #e3e6eb);
+  border-radius: 8px;
+  background: #f3f4f6;
+}
+
+.rpto-public-disclosure .rpto-public-disclosure__hint {
+  margin: 0.8rem 0 0;
+  color: var(--muted, #5f6b7a);
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+@media (max-width: 650px) {
+  .rpto-public-disclosure {
+    padding: 1.5rem 0.25rem;
+  }
+
+  .rpto-public-disclosure__actions .btn {
+    flex: 1 1 150px;
+    text-align: center;
+  }
+
+  .rpto-public-disclosure__viewer {
+    height: 65vh;
+    min-height: 400px;
+  }
+}
+
+/* PUBLIC DISCLOSURE END */

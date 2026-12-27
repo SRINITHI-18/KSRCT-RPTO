@@ -1,0 +1,160 @@
+.rpto-course-pricing {
+  padding: 3rem 0;
+  background: #fff;
+}
+
+.rpto-course-pricing__inner {
+  width: min(1400px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.rpto-course-pricing__heading {
+  margin: 0 0 2rem;
+  color: var(--navy, #021b45);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.rpto-course-pricing__heading span {
+  color: var(--orange, #f47f24);
+}
+
+/* Three boxes side by side on desktop. */
+.rpto-course-pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.rpto-price-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 2.25rem 1.5rem;
+  border: 1px solid var(--border, #e3e6eb);
+  border-top: 4px solid var(--orange, #f47f24);
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(2, 27, 69, 0.06);
+}
+
+.rpto-price-card__title {
+  display: grid;
+  align-content: center;
+  min-height: 4.5em;
+  margin: 0 0 1.5rem;
+  color: var(--navy, #021b45);
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.rpto-price-card__audience {
+  margin: 0 0 0.25rem;
+  color: var(--muted, #5f6b7a);
+  font-size: 0.9rem;
+}
+
+.rpto-price-card__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  min-height: 80px;
+  gap: 0.35rem;
+  color: var(--navy, #021b45);
+}
+
+.rpto-price-card__currency {
+  font-size: 1.2rem;
+}
+
+.rpto-price-card__price strong {
+  font-size: clamp(2.5rem, 3.2vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.rpto-price-card__gst {
+  color: var(--muted, #5f6b7a);
+  font-size: 0.9rem;
+}
+
+.rpto-price-card__pending {
+  color: var(--navy, #021b45);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.rpto-price-card__features {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.75rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.rpto-price-card__features li {
+  color: var(--muted, #5f6b7a);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* Buttons stay aligned at the bottom of the cards. */
+.rpto-price-card__enroll {
+  display: inline-block;
+  align-self: center;
+  min-width: 160px;
+  max-width: 100%;
+  margin-top: auto;
+  padding: 0.85rem 1.75rem;
+  border: 2px solid var(--navy, #021b45);
+  border-radius: 5px;
+  background: var(--navy, #021b45);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.rpto-price-card__enroll:hover {
+  border-color: var(--orange, #f47f24);
+  background: var(--orange, #f47f24);
+  color: var(--navy, #021b45);
+}
+
+.rpto-price-card__enroll:focus-visible {
+  outline: 3px solid var(--orange, #f47f24);
+  outline-offset: 4px;
+}
+
+.rpto-enrollment-form-target {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 1000px) {
+  .rpto-course-pricing__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .rpto-course-pricing__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rpto-price-card__title {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rpto-price-card__enroll {
+    transition: none;
+  }
+}

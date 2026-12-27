@@ -1,0 +1,19 @@
+﻿/* KSRCT Global Typography */
+html,
+body,
+#root {
+    font-family: "Lexend Deca", sans-serif;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+    font-family: "Lexend Deca", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, a, span, li, label, strong, small {
+    font-family: "Lexend Deca", sans-serif !important;
+}
